@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: Calendário Astronômico
+  structure:
+    - type: space
+      key: calendario-astronomico
+      title: Calendário Astronômico
+      path: calendario-astronomico
+      default: true
+      content:
+        directory: /
